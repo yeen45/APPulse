@@ -1,0 +1,101 @@
+/* ============================================
+   PeerPulse - My Feedback Page Styles
+   ============================================ */
+
+.my-summary-page .section-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--gray-800);
+    margin-bottom: 4px;
+}
+
+.my-summary-page .section-subtitle {
+    color: var(--gray-400);
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+}
+
+.my-summary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.my-summary-overall {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    background: rgba(108, 99, 255, 0.06);
+    border-radius: var(--radius-sm);
+    margin-bottom: 20px;
+}
+
+.my-summary-overall-label {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--gray-700);
+}
+
+.my-summary-overall-value {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.my-summary-bar {
+    margin-bottom: 14px;
+}
+
+.my-summary-bar:last-child {
+    margin-bottom: 0;
+}
+
+.my-summary-bar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+    font-size: 0.85rem;
+    color: var(--gray-600);
+}
+
+.my-summary-bar-track {
+    height: 10px;
+    background: var(--gray-100);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.my-summary-bar-fill {
+    height: 100%;
+    border-radius: 5px;
+    transition: width 0.6s ease;
+}
+
+.my-summary-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.my-summary-comment {
+    font-size: 0.85rem;
+    color: var(--gray-600);
+    font-style: italic;
+    padding: 10px 14px;
+    background: var(--gray-50);
+    border-left: 3px solid var(--primary);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    margin-bottom: 8px;
+}
+
+.my-summary-comment:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .my-summary-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,124 @@
+/* ============================================
+   PeerPulse - Give Feedback Page Styles
+   ============================================ */
+
+/* Anonymous Notice */
+.anonymous-notice {
+    background: rgba(108, 99, 255, 0.05);
+    border: 1.5px solid rgba(108, 99, 255, 0.15);
+    border-radius: var(--radius-md);
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.anonymous-notice i {
+    font-size: 1.4rem;
+    color: var(--primary);
+}
+
+.anonymous-notice p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--gray-600);
+}
+
+.anonymous-notice strong {
+    color: var(--gray-800);
+}
+
+/* Feedback Form */
+.feedback-form {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    border: 1px solid var(--gray-200);
+    box-shadow: var(--shadow-sm);
+}
+
+.feedback-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+/* Rating Section */
+.rating-section {
+    margin-bottom: 28px;
+}
+
+.rating-section h6 {
+    font-weight: 700;
+    color: var(--gray-800);
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.rating-item {
+    margin-bottom: 28px;
+    padding: 16px 20px;
+    background: var(--gray-50);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--gray-100);
+    transition: all var(--transition-fast);
+}
+
+.rating-item:hover {
+    background: var(--white);
+    border-color: rgba(108, 99, 255, 0.15);
+    box-shadow: 0 2px 8px rgba(108, 99, 255, 0.06);
+}
+
+.rating-item-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.rating-item-label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--gray-700);
+}
+
+.rating-item-value {
+    width: 34px;
+    height: 34px;
+    border-radius: var(--radius-full);
+    background: var(--primary);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.85rem;
+    box-shadow: 0 2px 8px rgba(108, 99, 255, 0.3);
+}
+
+/* Comment Section */
+.comment-section {
+    margin-bottom: 24px;
+}
+
+.comment-section label {
+    font-weight: 600;
+    color: var(--gray-700);
+    margin-bottom: 8px;
+    display: block;
+}
+
+.comment-section textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Submit Button */
+.submit-feedback-btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+}
